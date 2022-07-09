@@ -11,3 +11,16 @@ Consider using the following fields:
 - game_modes
 
 Consider using 1080p image for cover.
+
+### Not working properly
+
+```python
+# Full list is available here: https://api-docs.igdb.com/#game-enums
+# Does not seem to work properly
+STATUS_RELEASED = 0
+STATUS_ALPHA = 2
+STATUS_BETA = 3
+STATUS_EARLY_ACCESS = 4
+
+GAME_STATUSES = (STATUS_RELEASED, STATUS_ALPHA, STATUS_BETA, STATUS_EARLY_ACCESS)
+```
