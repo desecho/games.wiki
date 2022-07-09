@@ -9,6 +9,15 @@ Consider using the following fields:
 - standalone_expansions
 - dlcs
 - game_modes
+- external_games
+- aggregated_rating
+- involved_companies
+- summary
+- genres
+- slug
+- videos
+- websites
+
 
 Consider using 1080p image for cover.
 
