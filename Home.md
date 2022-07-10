@@ -33,3 +33,11 @@ STATUS_EARLY_ACCESS = 4
 
 GAME_STATUSES = (STATUS_RELEASED, STATUS_ALPHA, STATUS_BETA, STATUS_EARLY_ACCESS)
 ```
+
+### Commands to create a DB user
+
+```sql
+CREATE USER 'games'@'10.%' IDENTIFIED BY 'password';
+GRANT ALL ON `games`.* to 'games'@'10.%';
+FLUSH PRIVILEGES;
+```
