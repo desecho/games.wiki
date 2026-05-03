@@ -41,3 +41,24 @@ CREATE USER 'games'@'10.%' IDENTIFIED BY 'password';
 GRANT ALL ON `games`.* to 'games'@'10.%';
 FLUSH PRIVILEGES;
 ```
+
+### Useful curl commands
+
+Get access token
+
+```bash
+curl -X POST "https://id.twitch.tv/oauth2/token" \
+  -d "client_id=[client_id]" \
+  -d "client_secret=[client_secret]" \
+  -d "grant_type=client_credentials"
+```
+
+Get platform list
+
+```bash
+curl 'https://api.igdb.com/v4/platforms' \
+-d 'fields abbreviation,alternative_name,category,checksum,created_at,generation,name,platform_family,platform_logo,platform_type,slug,summary,updated_at,url,versions,websites; limit 500;' \
+-H 'Client-ID: [client_id]' \
+-H 'Authorization: Bearer [token]' \
+-H 'Accept: application/json' 
+```
