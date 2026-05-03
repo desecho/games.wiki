@@ -62,3 +62,9 @@ curl 'https://api.igdb.com/v4/platforms' \
 -H 'Authorization: Bearer [token]' \
 -H 'Accept: application/json' 
 ```
+
+### Filter by platform name
+
+```bash
+cat file.json | jq '.[] | select(.name == "Oculus VR")'
+```
